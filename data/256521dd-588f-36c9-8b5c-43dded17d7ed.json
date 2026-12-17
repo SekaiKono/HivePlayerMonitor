@@ -1,7 +1,7 @@
 {
   "uuid": "256521dd-588f-36c9-8b5c-43dded17d7ed",
   "createdAt": "2026-09-10T17:03:32.156Z",
-  "lastUpdated": "2026-12-17T11:20:32.174Z",
+  "lastUpdated": "2026-12-17T11:30:43.006Z",
   "playerInfo": {
     "main": {
       "UUID": "256521dd-588f-36c9-8b5c-43dded17d7ed",
@@ -99637,6 +99637,13 @@
     },
     {
       "timestamp": "2026-12-17T11:20:32.174Z",
+      "totalGames": 400,
+      "victories": 298,
+      "winRate": 74.5,
+      "newGames": 0
+    },
+    {
+      "timestamp": "2026-12-17T11:30:43.006Z",
       "totalGames": 400,
       "victories": 298,
       "winRate": 74.5,
